@@ -1,0 +1,13 @@
+{
+  "source": "https://rdp.scag.ca.gov/mapping/rest/services/LDX/Existinglanduse_poly_OR/MapServer/0",
+  "bounds": [
+    -117.95771300000801,
+    33.563999999656986,
+    -117.78388299986963,
+    33.671746999922306
+  ],
+  "selection": "envelope intersects; includes land outside boundary",
+  "count": 55701,
+  "object_id_field": "OBJECTID",
+  "scottsdale_note": null
+}

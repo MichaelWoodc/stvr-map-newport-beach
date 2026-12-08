@@ -16,3 +16,5 @@ fetch('data/areas.json').then(r=>r.json()).then(a=>{window.areas=a;a.forEach(x=>
 
 
 for (const id of ['per-bedroom','extra-guests','include-extra']) { document.querySelector('#'+id).addEventListener('input',()=>{document.querySelector('#extra-guests').disabled=!document.querySelector('#include-extra').checked;if(current)draw()}); }
+
+setupParcelLoader(map, 'newport-beach');
